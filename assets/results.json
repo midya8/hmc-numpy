@@ -1,0 +1,190 @@
+{
+  "acceptance_vs_step_size": {
+    "eps": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4,
+      0.6,
+      0.8,
+      1.1,
+      1.5
+    ],
+    "accept_prob": [
+      0.9987,
+      0.9912,
+      0.9842,
+      0.9937,
+      0.9422,
+      0.8413,
+      0.8013,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "step_jitter": {
+    "no_jitter_ess": [
+      378,
+      348,
+      271
+    ],
+    "jitter_ess": [
+      2916,
+      3505,
+      2766
+    ],
+    "no_jitter_eps": 0.913,
+    "jitter_eps": 0.982
+  },
+  "matched_budget": [
+    {
+      "target": "correlated gaussian",
+      "hmc": {
+        "eps": 0.392,
+        "accept": 0.879,
+        "ess": [
+          4000,
+          4000
+        ],
+        "ess_per_1k_evals": [
+          50.0,
+          50.0
+        ]
+      },
+      "hmc_unit_mass": {
+        "ess": [
+          4000,
+          4000
+        ],
+        "ess_per_1k_evals": [
+          50.0,
+          50.0
+        ]
+      },
+      "metropolis": {
+        "scale": 1.273,
+        "accept": 0.24,
+        "ess": [
+          1874,
+          1891
+        ],
+        "ess_per_1k_evals": [
+          20.151,
+          20.329
+        ]
+      }
+    },
+    {
+      "target": "banana",
+      "hmc": {
+        "eps": 0.713,
+        "accept": 0.851,
+        "ess": [
+          2184,
+          1436
+        ],
+        "ess_per_1k_evals": [
+          27.305,
+          17.944
+        ]
+      },
+      "hmc_unit_mass": {
+        "ess": [
+          2616,
+          2737
+        ],
+        "ess_per_1k_evals": [
+          32.695,
+          34.207
+        ]
+      },
+      "metropolis": {
+        "scale": 3.609,
+        "accept": 0.198,
+        "ess": [
+          4476,
+          3379
+        ],
+        "ess_per_1k_evals": [
+          48.129,
+          36.335
+        ]
+      }
+    },
+    {
+      "target": "logistic posterior",
+      "hmc": {
+        "eps": 0.982,
+        "accept": 0.853,
+        "ess": [
+          2916,
+          3505,
+          2766
+        ],
+        "ess_per_1k_evals": [
+          36.45,
+          43.816,
+          34.579
+        ]
+      },
+      "hmc_unit_mass": {
+        "ess": [
+          3257,
+          3627,
+          3339
+        ],
+        "ess_per_1k_evals": [
+          40.716,
+          45.338,
+          41.74
+        ]
+      },
+      "metropolis": {
+        "scale": 0.499,
+        "accept": 0.211,
+        "ess": [
+          3948,
+          3783,
+          2949
+        ],
+        "ess_per_1k_evals": [
+          42.448,
+          40.676,
+          31.714
+        ]
+      }
+    }
+  ],
+  "logistic_posterior": {
+    "hmc_mean": [
+      1.073,
+      0.305,
+      -1.621
+    ],
+    "hmc_cov_diag": [
+      0.0607,
+      0.073,
+      0.1226
+    ],
+    "map": [
+      1.042,
+      0.288,
+      -1.55
+    ],
+    "laplace_cov_diag": [
+      0.0608,
+      0.0678,
+      0.1118
+    ],
+    "ess": [
+      3343,
+      3503,
+      3306
+    ],
+    "eps": 0.963,
+    "accept": 0.861
+  }
+}

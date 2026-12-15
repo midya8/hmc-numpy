@@ -1,0 +1,12 @@
+[project]
+name = "hmc-numpy"
+version = "0.1.0"
+description = "Hamiltonian Monte Carlo in NumPy with hand-written gradients"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
